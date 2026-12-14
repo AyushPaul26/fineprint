@@ -1,6 +1,7 @@
 {
-  "commit": "fff0d9575e4fd2d62ee52f29d1de26b4f695030b",
+  "commit": "0716345a62447b25dd6156149d8fa529c7b76904",
   "entries": [
+    {"date":"2026-12-14","commit":"0716345","pr":897,"id":"sandvpn","name":"SandVPN","added":true},
     {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"aura-vpn","name":"Aura VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
     {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"duckduckgo-vpn","name":"DuckDuckGo VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
     {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"now-vpn","name":"Now VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
