@@ -1,6 +1,7 @@
 {
-  "commit": "f4e716acdd36e29717b74c8d0cc4305a184af73d",
+  "commit": "a43c45168647c593125f880068e974d78760ae24",
   "entries": [
+    {"date":"2026-12-14","commit":"c547cac","pr":981,"id":"fastestvpn","name":"FastestVPN","changes":[{"key":"pricing.refund_days","grade":"good"}]},
     {"date":"2026-12-14","commit":"f4e716a","pr":980,"id":"bitdefender-vpn","name":"Bitdefender VPN","changes":[{"key":"account.payment","grade":"bad"}]},
     {"date":"2026-12-14","commit":"f573816","pr":979,"id":"hotspot-shield","name":"Hotspot Shield","changes":[{"key":"identity.funding","from":"Not checked","to":"Subscriptions, Ads"},{"key":"logging.shared","from":"Not checked","to":"Ad or analytics partners","grade":"bad"}]},
     {"date":"2026-12-14","commit":"1ddbec8","pr":978,"id":"webroot-secure-vpn","name":"Webroot Secure VPN","changes":[{"key":"identity.funding","from":"Not checked","to":"Subscriptions"},{"key":"logging.shared","from":"Not checked","to":"Ad or analytics partners","grade":"bad"},{"key":"transparency.disclosure","from":"Not checked","to":"Yes","grade":"good"},{"key":"account.deletion","from":"Not checked","to":"Ask support","grade":"ok"},{"key":"features.data_cap","from":"Not checked","to":"Unlimited","grade":"good"},{"key":"clients.releases","from":"Not checked","to":"1 latest release, latest Oct 2026","grade":"good"},{"key":"clients.store_label","from":"Not checked","to":"Data Not Collected","grade":"good"},{"key":"pricing.trial_days","from":"Not checked","to":"7 days"},{"key":"other.support","from":"Not checked","to":"Tickets"}]},
