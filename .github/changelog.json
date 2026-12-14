@@ -1,6 +1,7 @@
 {
-  "commit": "85d9dfe5877ee8359ba7829b5f24a4cbcdc887a7",
+  "commit": "fb316c3b32c36c33e750a50cc13c661ff925f733",
   "entries": [
+    {"date":"2026-12-14","commit":"fb316c3","pr":906,"id":"vpn-prime","name":"VPN Prime","added":true},
     {"date":"2026-12-14","commit":"85d9dfe","pr":905,"id":"star-vpn","name":"Star VPN","added":true},
     {"date":"2026-12-14","commit":"247b867","pr":904,"id":"fastvpn","name":"FastVPN","checked":true,"changes":[{"key":"features.obfuscation","grade":"good"}]},
     {"date":"2026-12-14","commit":"cc5ed3c","pr":903,"id":"mysterium-vpn","name":"Mysterium VPN","checked":true,"changes":[{"key":"logging.source_ip","grade":"good"},{"key":"account.email","grade":"bad"},{"key":"security.kill_switch","grade":"good"},{"key":"features.connections","grade":"good"},{"key":"features.multihop","grade":"good"},{"key":"features.split_tunnel"},{"key":"pricing.best"},{"key":"pricing.refund_days","grade":"ok"},{"key":"ethics.misleading_claims","grade":"bad"}]},
