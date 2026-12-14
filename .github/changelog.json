@@ -1,6 +1,7 @@
 {
-  "commit": "6106b048c00efd8e36fbe2bbc0f761efe0191ab4",
+  "commit": "ac13c52428562085dc4ee6f75b7c1fe29df2b80d",
   "entries": [
+    {"date":"2026-12-14","commit":"ac13c52","pr":902,"id":"ultravpn","name":"UltraVPN","checked":true,"changes":[{"key":"pricing.monthly","from":"US$7.99/mo","to":"US$8.99/mo"}]},
     {"date":"2026-12-14","commit":"6106b04","pr":901,"id":"vpntunnel","name":"VPNTunnel","checked":true},
     {"date":"2026-12-14","commit":"3509e60","pr":900,"id":"vpnsix","name":"VPNSix","added":true},
     {"date":"2026-12-14","commit":"f905182","pr":899,"id":"windscribe","name":"Windscribe","checked":true,"changes":[{"key":"jurisdiction.hq"}]},
