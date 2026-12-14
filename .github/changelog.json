@@ -1,6 +1,7 @@
 {
-  "commit": "a43c45168647c593125f880068e974d78760ae24",
+  "commit": "0b82c697a64388a21dcb4ba07562af03127c1e7a",
   "entries": [
+    {"date":"2026-12-14","commit":"0b82c69","pr":982,"id":"veepn","name":"VeePN","changes":[{"key":"pricing.refund_days","grade":"good"}]},
     {"date":"2026-12-14","commit":"c547cac","pr":981,"id":"fastestvpn","name":"FastestVPN","changes":[{"key":"pricing.refund_days","grade":"good"}]},
     {"date":"2026-12-14","commit":"f4e716a","pr":980,"id":"bitdefender-vpn","name":"Bitdefender VPN","changes":[{"key":"account.payment","grade":"bad"}]},
     {"date":"2026-12-14","commit":"f573816","pr":979,"id":"hotspot-shield","name":"Hotspot Shield","changes":[{"key":"identity.funding","from":"Not checked","to":"Subscriptions, Ads"},{"key":"logging.shared","from":"Not checked","to":"Ad or analytics partners","grade":"bad"}]},
