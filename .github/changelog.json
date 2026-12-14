@@ -1,6 +1,7 @@
 {
-  "commit": "cc5ed3c1bd27ede6f8aec7f06b15329b22624232",
+  "commit": "247b867c09cf7a9d6483b62662d2ba2b687dc4b1",
   "entries": [
+    {"date":"2026-12-14","commit":"247b867","pr":904,"id":"fastvpn","name":"FastVPN","checked":true,"changes":[{"key":"features.obfuscation","grade":"good"}]},
     {"date":"2026-12-14","commit":"cc5ed3c","pr":903,"id":"mysterium-vpn","name":"Mysterium VPN","checked":true,"changes":[{"key":"logging.source_ip","grade":"good"},{"key":"account.email","grade":"bad"},{"key":"security.kill_switch","grade":"good"},{"key":"features.connections","grade":"good"},{"key":"features.multihop","grade":"good"},{"key":"features.split_tunnel"},{"key":"pricing.best"},{"key":"pricing.refund_days","grade":"ok"},{"key":"ethics.misleading_claims","grade":"bad"}]},
     {"date":"2026-12-14","commit":"ac13c52","pr":902,"id":"ultravpn","name":"UltraVPN","checked":true,"changes":[{"key":"pricing.monthly","from":"US$7.99/mo","to":"US$8.99/mo"}]},
     {"date":"2026-12-14","commit":"6106b04","pr":901,"id":"vpntunnel","name":"VPNTunnel","checked":true},
