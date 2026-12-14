@@ -1,6 +1,7 @@
 {
-  "commit": "fb316c3b32c36c33e750a50cc13c661ff925f733",
+  "commit": "807161d48784e5f530085d8f10afd0e6c0dd1f50",
   "entries": [
+    {"date":"2026-12-14","commit":"807161d","pr":907,"id":"intego-vpn","name":"Intego VPN","changes":[{"key":"features.blocking","added":["Ads","Trackers","Malware"]}]},
     {"date":"2026-12-14","commit":"fb316c3","pr":906,"id":"vpn-prime","name":"VPN Prime","added":true},
     {"date":"2026-12-14","commit":"85d9dfe","pr":905,"id":"star-vpn","name":"Star VPN","added":true},
     {"date":"2026-12-14","commit":"247b867","pr":904,"id":"fastvpn","name":"FastVPN","checked":true,"changes":[{"key":"features.obfuscation","grade":"good"}]},
