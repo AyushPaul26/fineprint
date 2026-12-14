@@ -1,6 +1,7 @@
 {
-  "commit": "f90518243da5f1c5e23797ef6207dedeff40c672",
+  "commit": "3509e603f54284d4a6ab7652c8a81e368ade0827",
   "entries": [
+    {"date":"2026-12-14","commit":"3509e60","pr":900,"id":"vpnsix","name":"VPNSix","added":true},
     {"date":"2026-12-14","commit":"f905182","pr":899,"id":"windscribe","name":"Windscribe","checked":true,"changes":[{"key":"jurisdiction.hq"}]},
     {"date":"2026-12-14","commit":"0cdccd7","pr":898,"id":"easylight-vpn","name":"EasyLight VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"account.payment","grade":"bad"},{"key":"clients.trackers","grade":"bad"},{"key":"pricing.monthly","from":"RUB 239.00/mo","to":"RUB 279.00/mo"},{"key":"pricing.best","from":"RUB 166.50/mo","to":"RUB 196.50/mo"}]},
     {"date":"2026-12-14","commit":"0716345","pr":897,"id":"sandvpn","name":"SandVPN","added":true},
