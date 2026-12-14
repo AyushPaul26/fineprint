@@ -1,6 +1,13 @@
 {
-  "commit": "1ae8a760f5e5ac4ec518d079152740e8216d887c",
+  "commit": "fff0d9575e4fd2d62ee52f29d1de26b4f695030b",
   "entries": [
+    {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"aura-vpn","name":"Aura VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
+    {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"duckduckgo-vpn","name":"DuckDuckGo VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
+    {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"now-vpn","name":"Now VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
+    {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"nthlink","name":"nthLink","changes":[{"key":"identity.owner","from":"Doesn't apply","to":"Unknown"}]},
+    {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"ostrich-vpn","name":"Ostrich VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
+    {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"ping-vpn","name":"Ping VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
+    {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"vpnify","name":"vpnify","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
     {"date":"2026-12-13","commit":"1ae8a76","pr":894,"id":"amnis","name":"Amnis","added":true},
     {"date":"2026-12-12","commit":"377b07b","pr":892,"id":"nordic-vpn","name":"Nordic VPN","changes":[{"key":"identity.owner"},{"key":"logging.timestamps","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"security.dns"},{"key":"infra.ram_only","from":"Unknown","to":"No (claimed)","grade":"bad"},{"key":"infra.hosting","from":"Unknown","to":"Rented (claimed)","grade":"ok"},{"key":"infra.servers"},{"key":"features.multihop"}]},
     {"date":"2026-12-12","commit":"ba2d0c5","pr":891,"id":"nordic-vpn","name":"Nordic VPN","added":true},
