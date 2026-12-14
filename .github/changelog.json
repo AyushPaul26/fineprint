@@ -1,6 +1,7 @@
 {
-  "commit": "0716345a62447b25dd6156149d8fa529c7b76904",
+  "commit": "0cdccd75e10fe242f784e9d868f4038c817e1885",
   "entries": [
+    {"date":"2026-12-14","commit":"0cdccd7","pr":898,"id":"easylight-vpn","name":"EasyLight VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"account.payment","grade":"bad"},{"key":"clients.trackers","grade":"bad"},{"key":"pricing.monthly","from":"RUB 239.00/mo","to":"RUB 279.00/mo"},{"key":"pricing.best","from":"RUB 166.50/mo","to":"RUB 196.50/mo"}]},
     {"date":"2026-12-14","commit":"0716345","pr":897,"id":"sandvpn","name":"SandVPN","added":true},
     {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"aura-vpn","name":"Aura VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
     {"date":"2026-12-14","commit":"fff0d95","pr":895,"id":"duckduckgo-vpn","name":"DuckDuckGo VPN","changes":[{"key":"identity.owner","from":"Unknown","to":"Doesn't apply"}]},
