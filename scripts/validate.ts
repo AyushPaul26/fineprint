@@ -7,11 +7,17 @@ import { loadCriteria, loadProviders } from '#lib/data/load.ts';
 const { values: args } = parseArgs({ options: { file: { type: 'string' } } });
 
 const sources = loadProviders();
+const target = args.file === undefined ? undefined : resolve(args.file);
+if (target !== undefined && !sources.some((source) => resolve(source.file) === target)) {
+  console.error(`✗ ${JSON.stringify(args.file)} isn't a provider file under data/providers/`);
+  process.exit(1);
+}
+
 const problems = check(loadCriteria(), sources, {
   icons: resolve('static/icons'),
   today: new Date()
 })
-  .filter((problem) => !args.file || resolve(problem.file) === resolve(args.file))
+  .filter((problem) => target === undefined || resolve(problem.file) === target)
   .map((problem) => ({ ...problem, file: relative(process.cwd(), problem.file) }));
 
 const errors = problems.filter((problem) => !problem.warning);
